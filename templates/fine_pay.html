@@ -1,0 +1,5 @@
+<h2>Fine Details</h2>
+
+{% for d in data %}
+<p>Book: {{d.issue.book.title}} | Fine Paid: {{d.fine_paid}}</p>
+{% endfor %}

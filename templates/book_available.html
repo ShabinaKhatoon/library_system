@@ -1,0 +1,13 @@
+<h2>📖 Available Books</h2>
+
+{% if books %}
+    {% for b in books %}
+        <div style="padding:10px; background:#fff; margin:10px; border-radius:8px;">
+            <b>{{ b.title }}</b> <br>
+            Author: {{ b.author }} <br>
+            Serial: {{ b.serial_no }}
+        </div>
+    {% endfor %}
+{% else %}
+    <p style="color:red;">No books available</p>
+{% endif %}

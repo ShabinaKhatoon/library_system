@@ -1,0 +1,11 @@
+<h2>Reports</h2>
+
+<h3>Issued Books</h3>
+{% for i in issued %}
+<p>{{i.book.title}} - {{i.user.username}}</p>
+{% endfor %}
+
+<h3>Returned Books</h3>
+{% for r in returned %}
+<p>{{r.issue.book.title}} - Fine Paid: {{r.fine_paid}}</p>
+{% endfor %}

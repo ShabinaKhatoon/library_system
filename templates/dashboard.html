@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+        }
+
+        /* Header */
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #34495e;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #f1c40f;
+        }
+
+        /* Cards */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 200px;
+            margin: 15px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: #e8f0fe;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>📚 Library Management System</h1>
+    <p>Welcome to Library Portal</p>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/books/">Books</a>
+    <a href="/issue/">Issue</a>
+    <a href="/return/">Return</a>
+    <a href="/fine/">Fine</a>
+    <a href="/reports/">Reports</a>
+</div>
+
+<!-- CARDS -->
+<div class="container">
+
+    <div class="card">
+        <a href="/books/">📖 Book Available</a>
+    </div>
+
+    <div class="card">
+        <a href="/add-book/">➕ Add Book</a>
+    </div>
+
+    <div class="card">
+        <a href="/issue/">📤 Issue Book</a>
+    </div>
+
+    <div class="card">
+        <a href="/return/">📥 Return Book</a>
+    </div>
+
+    <div class="card">
+        <a href="/fine/">💰 Fine Details</a>
+    </div>
+
+    <div class="card">
+        <a href="/reports/">📊 Reports</a>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    Library Management System © 2026
+</div>
+
+</body>
+</html>

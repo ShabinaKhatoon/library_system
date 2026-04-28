@@ -1,0 +1,31 @@
+<h2>Return Book</h2>
+
+{% if error %}
+<p style="color:red">{{error}}</p>
+{% endif %}
+
+<form method="post">
+{% csrf_token %}
+
+<label>Select Issued Book:</label>
+<select name="issue">
+    <option value="">--Select--</option>
+    {% for i in issues %}
+        <option value="{{i.id}}">{{i.book.title}}</option>
+    {% endfor %}
+</select>
+
+<br><br>
+
+Return Date:
+<input type="date" name="return_date" required>
+
+<br><br>
+
+Fine Paid:
+<input type="checkbox" name="fine_paid">
+
+<br><br>
+
+<button type="submit">Confirm Return</button>
+</form>
