@@ -47,5 +47,5 @@ It manages books, users, issue/return operations, membership, and fine calculati
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/ShabinaKhatoon/library-system.git
+git clone https://github.com/ShabinaKhatoon/library_system
 cd library-system
